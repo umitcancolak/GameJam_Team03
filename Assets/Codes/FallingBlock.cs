@@ -15,6 +15,6 @@ public class FallingBlock : MonoBehaviour
     public void Fall()
     {
         rb.bodyType = RigidbodyType2D.Dynamic;
-        Destroy(gameObject, 5f);
+        Destroy(gameObject, 2f);
     }
 }
