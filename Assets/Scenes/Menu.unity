@@ -422,7 +422,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Camon what are you waiting for? You can use WASD to move.
+  m_text: Cmon what are you waiting for? You can use WASD to move.
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: f5576ba60ff26440997c055afe4eb67f, type: 2}
   m_sharedMaterial: {fileID: -8262001546168440535, guid: f5576ba60ff26440997c055afe4eb67f, type: 2}
@@ -554,7 +554,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
+  m_BackGroundColor: {r: 0.29411766, g: 0.24313726, b: 0.24313726, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
