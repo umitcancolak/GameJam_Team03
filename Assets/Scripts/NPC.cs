@@ -8,10 +8,12 @@ public class NPC : MonoBehaviour
     private bool _isWalking;
     private Rigidbody2D _rb;
     [SerializeField] private float destroyDuration;
+    private Animator _animator;
     
     void Start()
     {
         _rb = GetComponent<Rigidbody2D>();
+        _animator = GetComponent<Animator>();
         _isWalking = false;
         StartCoroutine(Walk());
     }
@@ -29,6 +31,8 @@ public class NPC : MonoBehaviour
         {
             _rb.linearVelocity = new Vector2(gameObject.transform.position.x * speed, _rb.linearVelocity.y);
         }
+        
+        _animator.SetBool("isWalking", _isWalking);
     }
 
     private void OnTriggerEnter2D(Collider2D other)

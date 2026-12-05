@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -19,7 +20,12 @@ public class PlayerMovement : MonoBehaviour
         _renderer = GetComponent<SpriteRenderer>();
         _animator = GetComponent<Animator>();
     }
-    
+
+    private void Update()
+    {
+        
+    }
+
     private void FixedUpdate()
     {
         _rb.linearVelocity = new Vector2(_moveInput.x * _speed, _rb.linearVelocity.y);
@@ -38,6 +44,8 @@ public class PlayerMovement : MonoBehaviour
         {
             _renderer.flipX = _moveInput.x < 0f;
         }
+        
+        _animator.SetBool("isRunning", _moveInput.x != 0);
     }
 
     public void OnJump(InputValue input)
