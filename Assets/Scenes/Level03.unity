@@ -131,7 +131,7 @@ GameObject:
   - component: {fileID: 20672377}
   - component: {fileID: 20672376}
   - component: {fileID: 20672379}
-  m_Layer: 8
+  m_Layer: 10
   m_Name: GateToBack
   m_TagString: Gate
   m_Icon: {fileID: 0}
@@ -552,7 +552,7 @@ GameObject:
   - component: {fileID: 147841430}
   - component: {fileID: 147841429}
   - component: {fileID: 147841432}
-  m_Layer: 8
+  m_Layer: 10
   m_Name: GateToNextLevel
   m_TagString: Gate
   m_Icon: {fileID: 0}

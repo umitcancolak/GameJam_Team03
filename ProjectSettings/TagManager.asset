@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Ground
+  - FallingBlock
   - NPC
   - Gate
   layers:
@@ -16,9 +17,9 @@ TagManager:
   - UI
   - Ground
   - Player
+  - block
+  - invis
   - Gate
-  - 
-  - 
   - 
   - 
   - 

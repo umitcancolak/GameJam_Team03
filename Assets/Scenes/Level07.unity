@@ -826,7 +826,7 @@ GameObject:
   - component: {fileID: 1159788837}
   - component: {fileID: 1159788836}
   - component: {fileID: 1159788835}
-  m_Layer: 8
+  m_Layer: 10
   m_Name: GateToNextLevel
   m_TagString: Gate
   m_Icon: {fileID: 0}
