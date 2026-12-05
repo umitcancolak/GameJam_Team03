@@ -9,21 +9,15 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private float _jumpForce;
     private bool _isGrounded;
     private SpriteRenderer _renderer;
+    [SerializeField] private bool invertMovement;
+    private Animator _animator;
+    private bool _isJumping;
     
     void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
         _renderer = GetComponent<SpriteRenderer>();
-    }
-    
-    void Start()
-    {
-        
-    }
-    
-    void Update()
-    {
-        
+        _animator = GetComponent<Animator>();
     }
     
     private void FixedUpdate()
@@ -34,6 +28,11 @@ public class PlayerMovement : MonoBehaviour
     public void OnMove(InputValue input)
     {
         _moveInput = input.Get<Vector2>();
+
+        if (invertMovement)
+        {
+            _moveInput.x *= -1;
+        }
         
         if (_moveInput.x != 0)
         {
@@ -43,10 +42,28 @@ public class PlayerMovement : MonoBehaviour
 
     public void OnJump(InputValue input)
     {
-        if (_isGrounded && input.isPressed)
+        if (input.isPressed && !invertMovement)
+        {
+            TryJump();
+        }
+    }
+
+    public void OnInvertedJump(InputValue input)
+    {
+        if (input.isPressed && invertMovement)
+        {
+            TryJump();
+        }
+    }
+
+    private void TryJump()
+    {
+        if (_isGrounded)
         {
             _isGrounded = false;
+            _isJumping = true;
             _rb.linearVelocity = Vector2.up * _jumpForce;
+            _animator.SetBool("isJumping", _isJumping);
         }
     }
     
@@ -56,6 +73,8 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             _isGrounded = true;
+            _isJumping = false;
+            _animator.SetBool("isJumping", _isJumping);
         }
     }
 
