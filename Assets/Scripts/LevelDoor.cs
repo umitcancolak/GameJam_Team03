@@ -10,6 +10,7 @@ public class LevelDoor : MonoBehaviour
         if (other.CompareTag("Player"))
         {
             SceneManager.LoadScene(levelName);
+            MenuText.ResetNarrative();
         }
     }
     

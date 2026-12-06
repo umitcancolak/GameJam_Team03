@@ -13,17 +13,13 @@ public class PlayerMovement : MonoBehaviour
     [SerializeField] private bool invertMovement;
     private Animator _animator;
     private bool _isJumping;
+    [SerializeField] private AudioSource audioSource;
     
     void Awake()
     {
         _rb = GetComponent<Rigidbody2D>();
         _renderer = GetComponent<SpriteRenderer>();
         _animator = GetComponent<Animator>();
-    }
-
-    private void Update()
-    {
-        
     }
 
     private void FixedUpdate()
@@ -71,6 +67,7 @@ public class PlayerMovement : MonoBehaviour
             _isGrounded = false;
             _isJumping = true;
             _rb.linearVelocity = Vector2.up * _jumpForce;
+            audioSource.Play();
             _animator.SetBool("isJumping", _isJumping);
         }
     }
