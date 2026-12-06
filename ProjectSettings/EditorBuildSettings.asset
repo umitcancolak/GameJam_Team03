@@ -6,10 +6,10 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/Level1.unity
+    path: Assets/Scenes/Level01.unity
     guid: 10e4360bcaddb654abe26ec19bf80197
   - enabled: 1
-    path: Assets/Scenes/Level2.unity
+    path: Assets/Scenes/Level02.unity
     guid: f510f41bca5111c44a1fc064ab646d44
   - enabled: 1
     path: Assets/Scenes/Level03.unity
@@ -18,16 +18,16 @@ EditorBuildSettings:
     path: Assets/Scenes/Level07.unity
     guid: 9c902730e751c38499d235b3a257d201
   - enabled: 1
-    path: Assets/Scenes/Level6.unity
+    path: Assets/Scenes/Level06.unity
     guid: a551d52f3b69e4cfeab12b74aebdd609
   - enabled: 1
     path: Assets/Scenes/Menu.unity
     guid: f921f222638a949e8babae4f3bdd020f
   - enabled: 1
-    path: Assets/Scenes/Level_FireWater.unity
+    path: Assets/Scenes/Level05.unity
     guid: 867d1539fa1997147aeb7f0af4011957
   - enabled: 1
-    path: Assets/Scenes/Level_Plant.unity
+    path: Assets/Scenes/Level04.unity
     guid: c0b4f1229711a0c49af50af1cd347397
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

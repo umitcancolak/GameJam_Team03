@@ -827,7 +827,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 56c8826f1e10e50489f50ea38ecf2de1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LevelDoor
-  levelName: Level2
+  levelName: Level02
 --- !u!1 &1332403113
 GameObject:
   m_ObjectHideFlags: 0
